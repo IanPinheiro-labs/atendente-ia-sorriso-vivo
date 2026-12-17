@@ -1,0 +1,1 @@
+{"description":"Atendente de WhatsApp com IA — Clínica Sorriso Vivo (projeto de aprendizado)","engines":{"node":">=18"},"main":"server.mjs","name":"atendente-ia-sorriso-vivo","scripts":{"start":"node server.mjs"},"type":"module","version":"1.0.0"}
